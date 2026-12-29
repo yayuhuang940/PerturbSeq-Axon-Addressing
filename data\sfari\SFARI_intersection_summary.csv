@@ -1,0 +1,13 @@
+set,n
+Developmental_gated,279
+SFARI,1230
+Dev∩SFARI,73
+Dev∩SFARI∩GO_AXON,25
+Dev∩SFARI∩AxonOrAdhesion,56
+Dev∩GO_AXON,25
+SFARI∩GO_AXON,257
+SFARI∩AxonOrAdhesion,784
+SFARI_any_disease,1179
+Dev∩SFARI_no_disease,0
+Dev∩SFARI_high_confidence_score1_2,56
+Dev∩SFARI_score1,17

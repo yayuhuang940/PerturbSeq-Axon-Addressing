@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or the Figure 1-2 analysis, please cite the associated manuscript and this repository."
+title: "Perturb-seq axon-address mapping: analysis code for Figures 1-2"
+type: software
+authors:
+  - name: "Yayu Huang"
+  # TODO: add full author list/ORCIDs and corresponding author before release.
+version: "1.0.0"
+date-released: "2026-12-29"
+repository-code: "https://github.com/<USER>/PerturbSeq-Axon-Addressing"
+license: "TODO-add-license"
+keywords:
+  - neuroscience
+  - axon guidance
+  - Perturb-seq
+  - single-cell RNA-seq
+  - Stereo-seq
+  - developmental biology

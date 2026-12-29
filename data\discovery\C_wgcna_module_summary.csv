@@ -1,0 +1,5 @@
+module,n_genes,top10_hub_genes,top10_kME
+M1,3324,Mapk9;Mapre3;Actr1b;Cacnb1;Gfra4;Ypel3;Ensa;Slc25a46;Arl8b;Scamp5,0.981;0.980;0.976;0.971;0.969;0.968;0.967;0.967;0.965;0.965
+M2,2395,Zfp28;Zfp280c;Iws1;Nup155;Zfp90;Zfp57;Bcl9;Zfp41;Kdm6b;Ppp2r3d,0.972;0.969;0.968;0.966;0.963;0.963;0.963;0.963;0.963;0.963
+M3,1268,Ipo4;Tysnd1;Rabif;Crip2;Arpc2;Stmn3;Pno1;Wdr47;Akr1a1;Gnb2,0.971;0.964;0.953;0.952;0.950;0.949;0.949;0.949;0.949;0.948
+M4,488,Rnf111;Cdk12;Ints8;Wapl;Srek1;Cnot4;Rbm33;Cep97;Rsf1;Bbof1,0.940;0.931;0.931;0.923;0.919;0.913;0.909;0.908;0.908;0.908

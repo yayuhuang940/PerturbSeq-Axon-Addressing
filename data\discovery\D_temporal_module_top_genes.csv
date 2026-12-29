@@ -1,0 +1,6 @@
+module,top25_genes
+T1_early,Fam107b;Cdkn1c;Msi1;Mettl9;Rhobtb3;Rnf182;Klhl7;Usp3;Rbbp4;Peli1;Smarcc1;Cblb;Gm3764;Srsf10;Tdrd3;Sox4;Hnrnpr;Rnf138;Sox11;Mex3b;Runx1t1;Vangl2;Rcbtb1;Rock1;Snrpg
+T2_early-mid,Dhx57;Daam1;Nyap1;Fabp5;Cuedc1;Ccdc112;Atat1;Srgap2;Rev3l;Cacng4;Psd2;Fsd1l;Agap1;Dync1i2;Kctd12;Nav2;Cetn3;Apc2;Samd14;Plppr3;Frmd3;Trappc4;Sla;Gpr85;Tbca
+T3_mid,Akr1a1;Vdac3;Nudt4;Rap1b;Atp13a2;Tmem65;Cdc42;Gnb2;Sfr1;Tmem150c;Crip2;Cd200;Nwd2;Akap7;Pde6d;Ubac1;Gdap1;Gtf2h5;Elp5;Dda1;Arpc2;Dnajb6;Fhod3;Actr1a;Tmem158
+T4_mid-late,Tubb4a;Ndel1;Gnl3l;Pcdh17;Ctxn1;Ndrg3;Ywhab;Idh3a;Clcn3;Ap2a1;Fkbp8;Rangap1;Atp6v0d1;Cplx2;Paqr9;Rab3a;Ak1;Phyhipl;Cltc;Snx3;Bsg;Fam171b;Mpv17l;Apba2;Ppp2r2c
+T5_late,Arhgef9;Mat2b;Mical2;Elmo2;Frrs1l;Dnajc27;Aak1;Sdha;Cdip1;Cnnm1;Gm28905;Atp2b3;Scn1b;Ubl3;Unc80;Klhl3;Nr3c1;Itm2c;Rprd1a;Dzank1;Tef;Pde1a;Cds2;Btbd8;Hipk3

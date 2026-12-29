@@ -1,0 +1,41 @@
+# Local environments / caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Rproj.user/
+
+# Large raw / processed data — do not commit
+*.h5ad
+*.h5
+*.npz
+*.npy
+*.rds
+*.RDS
+*.loom
+*.mtx
+*.tif
+*.tiff
+*.psd
+*.ai
+*.xlsx
+*.xls
+*.pptx
+*.docx
+
+# Large intermediate matrices (keep curated source tables in data/)
+data/**/*.csv.gz
+!data/pseudobulk/pseudobulk_logexpr_projection_mean.csv.gz
+*.bin
+*.zip
+*.tar.gz
+
+# Local outputs
+figures/
+*.log
+*~ 
+.DS_Store
+Thumbs.db

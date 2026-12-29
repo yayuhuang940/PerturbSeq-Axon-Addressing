@@ -1,0 +1,26 @@
+SFARI_gene,gene-name,gene-score,syndromic,number-of-reports,genetic-category,developmental_gene,dev_best_class,dev_address_rank,dev_address_score,dev_validated_strong,Epilepsy,ID,ACC,Autism,Cerebral_Palsy,NCARS,Disease_overlap_count,GO_AXON,AxonOrAdhesion
+NFIB,nuclear factor I B,2.0,1,7,"Rare Single Gene Mutation, Syndromic",NFIB,CThPN,23,0.9523531286518644,True,1,1,1,1,1,0,5,1,1
+LHX2,LIM homeobox 2,2.0,0,5,"Rare Single Gene Mutation, Syndromic",LHX2,CPN_like,30,0.95078614681823,True,1,1,1,1,0,0,4,1,1
+AUTS2,activator of transcription and developmental regulatorAUTS2,1.0,0,74,"Rare Single Gene Mutation, Syndromic, Genetic Association, Functional",AUTS2,CPN_like,48,0.9414373738446828,True,1,1,1,1,1,0,5,1,1
+TBR1,"T-box, brain, 1",1.0,0,48,"Rare Single Gene Mutation, Syndromic, Genetic Association, Functional",TBR1,CThPN,59,0.933751195155636,True,1,1,1,1,1,0,5,1,1
+CDH2,cadherin 2,3.0,1,8,"Rare Single Gene Mutation, Syndromic",CDH2,CThPN,61,0.9329411452246892,True,1,1,1,1,1,1,6,1,1
+RFX3,regulatory factor X3,1.0,0,12,"Rare Single Gene Mutation, Syndromic, Functional",RFX3,CPN_like,65,0.927369064060342,True,1,1,1,1,0,0,4,1,0
+EPHB1,EPH receptor B1,3.0,0,10,Rare Single Gene Mutation,EPHB1,CThPN,69,0.9259534686072451,True,1,1,1,1,0,0,4,1,1
+ANK3,ankyrin 3,1.0,0,38,"Rare Single Gene Mutation, Genetic Association, Functional",ANK3,CThPN,81,0.9119728035695314,True,1,1,1,1,1,0,5,1,1
+CUX2,cut like homeobox 2,2.0,1,16,"Rare Single Gene Mutation, Syndromic",CUX2,CPN_like,119,0.8726628067566132,True,1,1,0,1,1,0,4,1,1
+UNC5D,unc-5 netrin receptor D,3.0,0,5,Rare Single Gene Mutation,UNC5D,CPN_like,125,0.8721634972909805,True,0,1,0,1,0,0,2,1,1
+RELN,Reelin,1.0,0,65,"Rare Single Gene Mutation, Syndromic, Genetic Association, Functional",RELN,SCPN,127,0.8718261978115373,True,1,1,1,1,1,0,5,1,1
+DCC,DCCnetrin 1 receptor,2.0,0,6,"Rare Single Gene Mutation, Genetic Association",DCC,CPN_like,136,0.870561988738978,True,1,1,1,1,1,0,5,1,1
+RPH3A,rabphilin 3A,3.0,0,7,"Rare Single Gene Mutation, Functional",RPH3A,CThPN,155,0.8679777966641878,True,1,1,1,1,1,0,5,1,0
+CDH13,cadherin 13,2.0,0,6,Rare Single Gene Mutation,CDH13,SCPN,167,0.8651041113353873,True,1,1,0,1,0,0,3,1,1
+CDH11,cadherin 11,2.0,0,8,"Rare Single Gene Mutation, Syndromic, Functional",CDH11,CThPN,198,0.8543848932327632,True,1,1,1,1,1,1,6,1,1
+BCL11B,BCL11 transcription factor B,3.0,0,10,"Rare Single Gene Mutation, Syndromic, Functional",BCL11B,SCPN,205,0.8505949219164984,True,1,1,1,1,1,0,5,1,1
+PLXNA4,Plexin A4,2.0,0,6,"Rare Single Gene Mutation, Functional",PLXNA4,CPN_like,216,0.842619249973441,True,1,1,0,1,0,0,3,1,1
+KIRREL3,Kin of IRRE like 3 (Drosophila),2.0,0,19,Rare Single Gene Mutation,KIRREL3,SCPN,217,0.8424280250717092,True,1,1,1,1,1,0,5,1,1
+CNTNAP2,contactin associated protein-like 2,2.0,1,104,"Rare Single Gene Mutation, Syndromic, Genetic Association, Functional",CNTNAP2,SCPN,222,0.841041644534155,True,1,1,1,1,1,0,5,1,1
+NR2F1,nuclear receptor subfamily 2 group F member 1,2.0,1,29,"Rare Single Gene Mutation, Syndromic, Genetic Association, Functional",NR2F1,CPN_like,228,0.8351083607776479,True,1,1,1,1,1,0,5,1,1
+ADCY1,adenylate cyclase 1,3.0,0,4,Rare Single Gene Mutation,ADCY1,CThPN,241,0.826362477424838,True,0,1,0,1,0,0,2,1,0
+FEZF2,FEZ family zinc finger 2,2.0,0,10,"Rare Single Gene Mutation, Genetic Association",FEZF2,SCPN,248,0.8192845001593541,True,1,1,0,1,1,0,4,1,1
+NEO1,Neogenin 1,2.0,0,4,Rare Single Gene Mutation,NEO1,CPN_like,266,0.7987065760118984,True,1,1,0,1,0,0,3,1,1
+NTRK3,"neurotrophic tyrosine kinase, receptor, type 3",2.0,0,15,"Rare Single Gene Mutation, Syndromic, Genetic Association",NTRK3,CThPN,268,0.7915993838308722,True,1,1,0,1,1,0,4,1,1
+PRICKLE1,Prickle homolog 1 (Drosophila),2.0,0,7,"Rare Single Gene Mutation, Syndromic, Functional",PRICKLE1,CThPN,275,0.7738553064910231,True,1,1,1,1,1,0,5,1,1

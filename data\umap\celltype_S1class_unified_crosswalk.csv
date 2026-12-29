@@ -1,0 +1,73 @@
+dataset,native_level,native_class_label,native_subclass_label,unified_developmental_class,n_cells,mapping_note
+PFC,S1_class,Astro,,Astro,5162,PFC/SSp keep native S1_class name; no change
+PFC,S1_class,CPN,,CPN,12316,PFC/SSp keep native S1_class name; no change
+PFC,S1_class,CPN23,,CPN23,5711,PFC/SSp keep native S1_class name; no change
+PFC,S1_class,CPN56,,CPN56,6581,PFC/SSp keep native S1_class name; no change
+PFC,S1_class,CR,,CR,6637,PFC/SSp keep native S1_class name; no change
+PFC,S1_class,CThPN,,CThPN,33080,PFC/SSp keep native S1_class name; no change
+PFC,S1_class,Endo,,Endo,2166,PFC/SSp keep native S1_class name; no change
+PFC,S1_class,IP,,IP,27314,PFC/SSp keep native S1_class name; no change
+PFC,S1_class,Inhibitory,,Inhibitory,14382,PFC/SSp keep native S1_class name; no change
+PFC,S1_class,Microglia,,Microglia,4637,PFC/SSp keep native S1_class name; no change
+PFC,S1_class,Migrating_neurons,,Migrating_neurons,44920,PFC/SSp keep native S1_class name; no change
+PFC,S1_class,NSC,,NSC,5648,PFC/SSp keep native S1_class name; no change
+PFC,S1_class,NearProjecting,,NearProjecting,1754,PFC/SSp keep native S1_class name; no change
+PFC,S1_class,Neuroblast,,Neuroblast,5730,PFC/SSp keep native S1_class name; no change
+PFC,S1_class,Oligo,,Oligo,4707,PFC/SSp keep native S1_class name; no change
+PFC,S1_class,SCPN,,SCPN,3887,PFC/SSp keep native S1_class name; no change
+PFC,S1_class,VLMC,,VLMC,1587,PFC/SSp keep native S1_class name; no change
+SSp,S1_class,Astro,,Astro,2692,PFC/SSp keep native S1_class name; no change
+SSp,S1_class,CPN,,CPN,9553,PFC/SSp keep native S1_class name; no change
+SSp,S1_class,CPN23,,CPN23,6121,PFC/SSp keep native S1_class name; no change
+SSp,S1_class,CR,,CR,839,PFC/SSp keep native S1_class name; no change
+SSp,S1_class,CThPN,,CThPN,5478,PFC/SSp keep native S1_class name; no change
+SSp,S1_class,Endo,,Endo,273,PFC/SSp keep native S1_class name; no change
+SSp,S1_class,IP,,IP,4717,PFC/SSp keep native S1_class name; no change
+SSp,S1_class,Inhibitory,,Inhibitory,8332,PFC/SSp keep native S1_class name; no change
+SSp,S1_class,Microglia,,Microglia,195,PFC/SSp keep native S1_class name; no change
+SSp,S1_class,Migrating_neurons,,Migrating_neurons,6539,PFC/SSp keep native S1_class name; no change
+SSp,S1_class,NSC,,NSC,18477,PFC/SSp keep native S1_class name; no change
+SSp,S1_class,Neuroblast,,Neuroblast,12563,PFC/SSp keep native S1_class name; no change
+SSp,S1_class,Oligo,,Oligo,1120,PFC/SSp keep native S1_class name; no change
+SSp,S1_class,SCPN,,SCPN,4055,PFC/SSp keep native S1_class name; no change
+SSp,S1_class,VLMC,,VLMC,481,PFC/SSp keep native S1_class name; no change
+VIS,class_label,Astro-Epen,Astro-TE NN,Astro,32089,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,IT Glut,CLA-EPd-CTX Car3 Glut,CPN,1834,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,IT Glut,L2/3 IT CTX Glut,CPN,83618,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,IT Glut,L4/5 IT CTX Glut,CPN,111320,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,IT Glut,L5 IT CTX Glut,CPN,21869,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,IT Glut,L6 IT CTX Glut,CPN,29784,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,CR Glut,CR Glut,CR,287,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,CR Glut,IMN CR,CR,1324,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label -> subclass_label,nonIT Glut,L6 CT CTX Glut,CThPN,70693,nonIT Glut split: L6 CT + L6b/CT -> CThPN; L5 ET -> SCPN; L5 NP -> NearProjecting
+VIS,class_label -> subclass_label,nonIT Glut,L6b CTX Glut,CThPN,4017,nonIT Glut split: L6 CT + L6b/CT -> CThPN; L5 ET -> SCPN; L5 NP -> NearProjecting
+VIS,class_label -> subclass_label,nonIT Glut,L6b/CT ENT Glut,CThPN,8011,nonIT Glut split: L6 CT + L6b/CT -> CThPN; L5 ET -> SCPN; L5 NP -> NearProjecting
+VIS,class_label -> subclass_label,Vascular,Endo NN,Endo,10998,Vascular split: Endo NN -> Endo; VLMC/Peri/SMC/ABC -> VLMC
+VIS,class_label,IP,IP IT,IP,1983,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,IP,IP nonIT,IP,2670,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,CNU-MGE GABA,Sst Chodl Gaba,Inhibitory,207,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,CTX-CGE GABA,CGE GABA,Inhibitory,1689,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,CTX-CGE GABA,Lamp5 Gaba,Inhibitory,5780,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,CTX-CGE GABA,Sncg Gaba,Inhibitory,1413,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,CTX-CGE GABA,Vip Gaba,Inhibitory,8513,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,CTX-MGE GABA,Lamp5 Lhx6 Gaba,Inhibitory,172,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,CTX-MGE GABA,MGE GABA,Inhibitory,4537,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,CTX-MGE GABA,MGE GABA RG,Inhibitory,1055,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,CTX-MGE GABA,Pvalb Gaba,Inhibitory,18399,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,CTX-MGE GABA,Pvalb chandelier Gaba,Inhibitory,579,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,CTX-MGE GABA,Sst Gaba,Inhibitory,12774,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,Immune,BAM NN,Microglia,1035,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,Immune,Microglia NN,Microglia,12033,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,IMN,IMN IT,Migrating_neurons,19940,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,IMN,IMN nonIT,Migrating_neurons,9302,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,Glioblast,Glioblast,NSC,5138,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,NEC,NEC,NSC,4605,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,RG,RG,NSC,5610,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label -> subclass_label,nonIT Glut,L5 NP CTX Glut,NearProjecting,8393,nonIT Glut split: L6 CT + L6b/CT -> CThPN; L5 ET -> SCPN; L5 NP -> NearProjecting
+VIS,class_label,OPC-Oligo,OPC NN,Oligo,19165,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label,OPC-Oligo,Oligo NN,Oligo,10322,native VIS class_label mapped to matching S1_class developmental name
+VIS,class_label -> subclass_label,nonIT Glut,L5 ET CTX Glut,SCPN,16863,nonIT Glut split: L6 CT + L6b/CT -> CThPN; L5 ET -> SCPN; L5 NP -> NearProjecting
+VIS,class_label -> subclass_label,Vascular,ABC NN,VLMC,116,Vascular split: Endo NN -> Endo; VLMC/Peri/SMC/ABC -> VLMC
+VIS,class_label -> subclass_label,Vascular,Peri NN,VLMC,2750,Vascular split: Endo NN -> Endo; VLMC/Peri/SMC/ABC -> VLMC
+VIS,class_label -> subclass_label,Vascular,SMC NN,VLMC,820,Vascular split: Endo NN -> Endo; VLMC/Peri/SMC/ABC -> VLMC
+VIS,class_label -> subclass_label,Vascular,VLMC NN,VLMC,10901,Vascular split: Endo NN -> Endo; VLMC/Peri/SMC/ABC -> VLMC
