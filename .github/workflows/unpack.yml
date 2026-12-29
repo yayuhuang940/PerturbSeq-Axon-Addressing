@@ -11,9 +11,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unpack archive and clean helper files
+      - name: Unpack archive with Python and clean helper files
         run: |
-          unzip -o PerturbSeq_AxonAddressing_github.zip -d .
+          python3 - <<'PY'
+          import zipfile
+          with zipfile.ZipFile('PerturbSeq_AxonAddressing_github.zip') as z:
+              z.extractall('.')
+          PY
           rm -f PerturbSeq_AxonAddressing_github.zip .github/workflows/unpack.yml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
